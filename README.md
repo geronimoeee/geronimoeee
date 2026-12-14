@@ -1,3 +1,5 @@
+<!-- Each image has a -m variant for screens up to 600px wide. -->
+
 <a href="https://my-porto-kk.vercel.app"><picture><source media="(max-width: 600px)" srcset="assets/hero-m.svg"><img src="assets/hero.svg" alt="On GitHub: Kaka Anditya Pambayung, web and mobile developer" width="100%"></picture></a>
 
 <p align="center"><a href="https://my-porto-kk.vercel.app"><b>Portfolio</b></a> &nbsp;·&nbsp; <a href="mailto:kakapambayungajah@gmail.com"><b>Email</b></a></p>
