@@ -786,6 +786,8 @@ This is the C4.5 decision tree from the app, built from its 34 training rows. It
 
 <a href="https://github.com/geronimoeee/geronimoeee/blob/main/assets/arcade.stl"><picture><source media="(max-width: 600px)" srcset="assets/arcade-m.svg"><img src="assets/arcade.svg" alt="Grab the arcade: open a 3D model you can turn" width="100%"></picture></a>
 
+<a href="https://github.com/geronimoeee?tab=achievements"><picture><source media="(max-width: 600px)" srcset="assets/capaian-m.svg"><img src="assets/capaian.svg" alt="GitHub achievements" width="100%"></picture></a>
+
 <a href="https://my-porto-kk.vercel.app"><picture><source media="(max-width: 600px)" srcset="assets/lanjut-m.svg"><img src="assets/lanjut.svg" alt="Visit my portfolio" width="100%"></picture></a>
 
 <p align="center"><img alt="Profile views" src="https://komarev.com/ghpvc/?username=geronimoeee&style=flat-square&color=111112&label=profile+views"></p>
