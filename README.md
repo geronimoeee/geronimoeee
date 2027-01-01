@@ -4,7 +4,7 @@
 
 <p align="center"><a href="https://my-porto-kk.vercel.app"><b>Portfolio</b></a> &nbsp;·&nbsp; <a href="mailto:kakapambayungajah@gmail.com"><b>Email</b></a></p>
 
-<p align="center"><a href="#menx"><img src="assets/n-menx.svg" alt="MenX" height="36"></a> <a href="#memory"><img src="assets/n-memory.svg" alt="Our Memory" height="36"></a> <a href="#warkop"><img src="assets/n-warkop.svg" alt="Warkop Konco" height="36"></a> <a href="#kurasi"><img src="assets/n-kurasi.svg" alt="Kurasi" height="36"></a> <a href="#rocket"><img src="assets/n-rocket.svg" alt="RocketPrintz" height="36"></a> <a href="#vga"><img src="assets/n-vga.svg" alt="Pilih VGA" height="36"></a></p>
+<p align="center"><a href="#user-content-menx"><img src="assets/n-menx.svg" alt="MenX" height="36"></a> <a href="#user-content-memory"><img src="assets/n-memory.svg" alt="Our Memory" height="36"></a> <a href="#user-content-warkop"><img src="assets/n-warkop.svg" alt="Warkop Konco" height="36"></a> <a href="#user-content-kurasi"><img src="assets/n-kurasi.svg" alt="Kurasi" height="36"></a> <a href="#user-content-rocket"><img src="assets/n-rocket.svg" alt="RocketPrintz" height="36"></a> <a href="#user-content-vga"><img src="assets/n-vga.svg" alt="Pilih VGA" height="36"></a></p>
 
 <p align="center">Buttons with a moving cursor open something to play with.</p>
 
